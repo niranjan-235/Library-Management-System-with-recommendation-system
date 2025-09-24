@@ -1,0 +1,59 @@
+/* RequestResearch.css */
+.request-container {
+  max-width: 420px;
+  margin: 50px auto;
+  padding: 25px 30px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+  font-family: "Segoe UI", Roboto, sans-serif;
+}
+
+.request-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2c3e50;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.request-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.request-container input {
+  padding: 12px 14px;
+  border: 1px solid #dcdfe3;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.request-container input:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 6px rgba(52, 152, 219, 0.3);
+  outline: none;
+}
+
+.request-container button {
+  padding: 12px;
+  background: linear-gradient(135deg, #3498db, #2ecc71);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.request-container button:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, #2980b9, #27ae60);
+}
+
+.request-container button:active {
+  transform: scale(0.98);
+}

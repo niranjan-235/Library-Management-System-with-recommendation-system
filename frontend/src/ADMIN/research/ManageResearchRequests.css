@@ -1,0 +1,110 @@
+.manage-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.08);
+  font-family: "Segoe UI", Roboto, sans-serif;
+}
+
+.manage-container h2 {
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 1.6rem;
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.requests-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.request-item {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 18px;
+  margin-bottom: 15px;
+  border: 1px solid #e6e9ef;
+  border-radius: 10px;
+  background: #fafbfc;
+  transition: background 0.2s ease;
+}
+
+.request-item:hover {
+  background: #f4f8ff;
+}
+
+.request-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.doi {
+  color: #7f8c8d;
+  font-size: 0.9rem;
+}
+
+.status-badge {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.status-badge.approved {
+  background-color: #eafaf1;
+  color: #27ae60;
+}
+
+.status-badge.pending {
+  background-color: #fef6e7;
+  color: #f39c12;
+}
+
+.status-badge.rejected {
+  background-color: #fdecea;
+  color: #e74c3c;
+}
+
+.upload-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.file-input {
+  flex: 1;
+  padding: 6px;
+  border: 1px solid #dcdfe3;
+  border-radius: 6px;
+  font-size: 14px;
+  background: #fff;
+}
+
+.upload-btn {
+  padding: 8px 14px;
+  background: linear-gradient(135deg, #3498db, #2ecc71);
+  color: #fff;
+  font-weight: 500;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.upload-btn:hover {
+  background: linear-gradient(135deg, #2980b9, #27ae60);
+  transform: translateY(-2px);
+}
+
+.upload-btn:active {
+  transform: scale(0.96);
+}
